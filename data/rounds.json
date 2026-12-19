@@ -1,6 +1,54 @@
 {
   "rounds": [
     {
+      "round": 1256,
+      "draw_date": "2026-12-26",
+      "published_at": "2026-12-19T21:14:53+09:00",
+      "games": [
+        [
+          4,
+          10,
+          28,
+          42,
+          43,
+          45
+        ],
+        [
+          3,
+          8,
+          9,
+          36,
+          37,
+          39
+        ],
+        [
+          16,
+          18,
+          19,
+          24,
+          25,
+          44
+        ],
+        [
+          3,
+          7,
+          18,
+          28,
+          32,
+          36
+        ],
+        [
+          6,
+          10,
+          18,
+          36,
+          42,
+          44
+        ]
+      ],
+      "result": null
+    },
+    {
       "round": 1255,
       "draw_date": "2026-12-19",
       "published_at": "2026-12-13T09:04:30+09:00",
@@ -46,7 +94,46 @@
           45
         ]
       ],
-      "result": null
+      "result": {
+        "numbers": [
+          4,
+          14,
+          16,
+          23,
+          31,
+          45
+        ],
+        "bonus": 27,
+        "source": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do?srchLtEpsd=1255",
+        "verified_at": "2026-12-19T21:14:53+09:00",
+        "matches": [
+          {
+            "game": 1,
+            "hits": 0,
+            "rank": null
+          },
+          {
+            "game": 2,
+            "hits": 0,
+            "rank": null
+          },
+          {
+            "game": 3,
+            "hits": 2,
+            "rank": null
+          },
+          {
+            "game": 4,
+            "hits": 1,
+            "rank": null
+          },
+          {
+            "game": 5,
+            "hits": 1,
+            "rank": null
+          }
+        ]
+      }
     },
     {
       "round": 1254,
